@@ -13,13 +13,7 @@ sudo apt install git
 sudo apt update
 ```
 
-### 1.2) Récupération du dossier GitHub sur votre espace de travail :
-Pour cela, exécutez dans votre espace de travail :
-```bash
-git clone https://github.com/ngueveu/shuttles-and-robots-challenge-for-students.git
-```
-
-### 1.3) Installation de ROS2 Jazzy
+### 1.2) Installation de ROS2 Jazzy
 Pour cela, suivre le tuto suivant : https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html
 
 Les lignes à executer sont les suivantes (le passage de la configuration locale en anglais est obligatoire) :
@@ -59,7 +53,7 @@ sudo apt install ros-jazzy-desktop
 ```
 ROS2 est maintenant installé.
 
-### 1.4) Installation d'extensions indispensables à la simulation
+### 1.3) Installation d'extensions indispensables à la simulation
 Exécuter les lignes suivantes :
 ```bash
 sudo apt update 
@@ -67,12 +61,18 @@ sudo apt install python3-xmlschema xsltproc xterm doxygen -y
 ```
 Ces lignes servent à installer des extensions de python3, le logiciel permettant d'ouvrir les noeuds dans des fenêtres xterm séparées, ainsi que doxygen permettant de créer la documentation du projet.
 
-### 1.5) Installation annexes
+### 1.4) Installation annexes
 Il peut être bon d'installer en plus sur les PC Vs Code, pour visualiser proprement le code en C++. Cette application est téléchargeable sur le lien suivant : https://code.visualstudio.com/download
 
-# 2) Compilation de l'espace de travail (Workspace) et de CoppeliaSim :
+# 2) Récupération et compilation de l'espace de travail (Workspace) et de CoppeliaSim :
 
-### 2.1) Compilation globale de ros_ws
+### 2.1) Récupération du dossier GitHub sur votre espace de travail :
+Pour cela, exécutez dans votre espace de travail :
+```bash
+git clone https://github.com/ngueveu/shuttles-and-robots-challenge-for-students.git
+```
+
+### 2.2) Compilation globale de ros_ws
 Avant de compiler l'interface du simulateur, il est nécessaire de compiler l'intégralité des packages ROS 2 de notre projet. Ouvrez un nouveau terminal puis déplacez vous ici : `shuttles-and-robots-challenge-for-students/celluleflexible/ros_ws`, exécutez alors:
 ```bash
 cd shuttles-and-robots-challenge-for-students/celluleflexible/ros_ws
@@ -88,7 +88,7 @@ source install/setup.bash
 ```
 La dernière ligne permet de charger (sourcer) votre espace de travail local afin que ROS 2 reconnaisse vos packages personnalisés.
 
-### 2.2) Compilation du dossier simROS2interface de CoppeliaSim
+### 2.3) Compilation du dossier simROS2interface de CoppeliaSim
 Dans le même terminal (pour conserver l'environnement ROS 2 et le workspace sourcés), déplacez-vous dans le dossier de CoppeliaSim :
 ```bash
 cd ../CoppeliaSim
