@@ -110,11 +110,19 @@ Le dossier est maintenant prêt pour lancer la simulation. On ouvre un nouveau t
 Avant d'exécuter les scripts, il faut impérativement sourcer ROS 2 ainsi que notre workspace local. Exécutez les lignes suivantes :
 ```bash
 source /opt/ros/jazzy/setup.bash
+```
+```bash
 cd celluleflexible/ros_ws
 source install/setup.bash
+```
+```bash
 cd ../../etu
 cp exemple/Tuto_Basique.main_commande.cpp .
-source script0_Compile.sh Tuto_Basique dataP2_1_1_n0
+```
+```bash
+source script0_Compile.sh Tuto_Basique data_P2_E34_1_1_r0
+```
+```bash
 ./script1_Run.sh
 ```
-Ces lignes configurent votre terminal, compilent l'intégralité des packages, et lancent la simulation en suivant le fichier `Tuto_Basique` et la dataprodconfig `dataP2_1_1_n0`.
+Ces lignes configurent votre terminal, compilent l'intégralité des packages, et lancent la simulation en suivant le fichier `Tuto_Basique` et la dataprodconfig `data_P2_E34_1_1_r0`.
