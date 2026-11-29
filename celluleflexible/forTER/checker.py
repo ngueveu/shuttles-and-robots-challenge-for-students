@@ -220,11 +220,12 @@ try:
             #print("empty line ? ", splitted[i])
     print(ProductConfig)
 
-    # Recuperation des postes autorises pour l'evacuation (compatibilite si absent)
-    if "Postes_evacuation" in ProductConfig:
-        postes_autorises = ProductConfig["Postes_evacuation"]
-    else:
-        postes_autorises = []
+    # Recuperation des postes autorises pour l'evacuation 
+    postes_autorises = ProductConfig["Postes_evacuation"]
+    #if "Postes_evacuation" in ProductConfig:
+    #    postes_autorises = ProductConfig["Postes_evacuation"]
+    #else:
+    #    postes_autorises = []
 
     #createalllines (Prod_qte, Prod_type, Prod_seqdeposte, Prod_dureeparposte)
     erreur_config = checkProductConfigKeys(ProductConfig)
