@@ -416,7 +416,7 @@ int main(int argc, char **argv)
 			if(M[182] && robot.TacheFinie(POSTE_3))
 			{
 				M[182]--;
-				robot.Evacuer();
+				robot.Evacuer(POSTE_3);
 				M[190]++;
 				display();
 			}
@@ -432,7 +432,7 @@ int main(int argc, char **argv)
 			if (M[200] && robot.FinDeplacerPiece(ROBOT_2)) // On évacue le produit final et redémarre la navette
 			{
 				M[200]--;
-				robot.Evacuer(); // Evacue le produit
+				robot.Evacuer(POSTE_3); // Evacue le produit
 				cmd.Ouvrir_PS(3); // la navette repart
 				cmd.Ouvrir_PS(2);
 				aiguillage.Gauche(3);
