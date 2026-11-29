@@ -75,6 +75,7 @@ Il peut être bon d'installer en plus sur les PC Vs Code, pour visualiser propre
 ### 2.1) Compilation globale de ros_ws
 Avant de compiler l'interface du simulateur, il est nécessaire de compiler l'intégralité des packages ROS 2 de notre projet. Ouvrez un nouveau terminal puis déplacez vous ici : `shuttles-and-robots-challenge-for-students/celluleflexible/ros_ws`, exécutez alors:
 ```bash
+cd shuttles-and-robots-challenge-for-students/celluleflexible/ros_ws
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
 source install/setup.bash
