@@ -106,6 +106,9 @@ Vous pouvez alors fermer ce terminal.
 
 # 3) Lancement de la simulation :
 Le dossier est maintenant prêt pour lancer la simulation. On ouvre un nouveau terminal dans le dossier principal (contenant `etu` et `celluleflexible`).
+```bash
+cd ../..
+```
 
 Avant d'exécuter les scripts, il faut impérativement sourcer ROS 2 ainsi que notre workspace local. Exécutez les lignes suivantes :
 ```bash
