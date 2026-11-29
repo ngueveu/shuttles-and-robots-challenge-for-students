@@ -8,8 +8,8 @@
 /*!
  * \file TeamEMPTY_main_commande.cpp
  * \brief code créé pour TER atelier flexible - fichier vide si besoin
- * \author Team EMPTY (N7 2022-2023)
- * \version 0.1
+ * \author Team EMPTY (N7 2026-2027)
+ * \version 1.1
  */
 
 #include "capteurs.h"
