@@ -32,8 +32,7 @@
 ## const vector<int> Prod_qte{ 	3, 
 ##				1 };
 ## 
-## const vector<int> Postes_evacuation{ 3, 
-##					4 };
+## const vector<int> Postes_evacuation{ 2, 3, 4 };
 ##
 ##
 ## Explications :
@@ -64,8 +63,8 @@
 ## 	veut dire qu’il faut faire sortir 3 produits de type 2, et 1 produit de type 5.
 ## 
 ## const vector<int> Postes_evacuation: specifie la liste des postes d’où les produits sont autorises a etre evacues une fois toutes leurs 
-## 	tâches terminees.
-## 	Exemple : const vector<int> Postes_evacuation{ 3, 4 }; signifie que l'evacuation peut se faire au poste 3 ou au poste 4.
+## 	tâches terminees. Tous les produits ont les mêmes postes d'évacuation autorises.
+## 	Exemple : const vector<int> Postes_evacuation{ 2, 3, 4 }; signifie que l'evacuation peut se faire au poste 2, au poste 3 ou au poste 4.
 ##
 ##
 ## Remarque : 
