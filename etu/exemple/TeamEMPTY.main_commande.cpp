@@ -18,6 +18,9 @@
 #include "RobotsInterface.h"
 #include "AigsInterface.h"
 #include <rclcpp/rclcpp.hpp>
+#include <std_msgs/msg/int32.hpp>
+#include <std_msgs/msg/byte.hpp> 
+#include "std_msgs/msg/string.hpp"
 #include <unistd.h>
 
 using namespace std;
@@ -173,7 +176,7 @@ int main(int argc, char **argv)
     {
         // Seulement si la simulation est en cours
         if(cmd.getPlay()==true)
-		{
+        {
             ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
             //////////////////////////////////////// | DEBUT PETRI  ETU | /////////////////////////////////////////
             ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
