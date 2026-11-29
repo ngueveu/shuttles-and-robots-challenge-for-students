@@ -8,8 +8,8 @@
 /*!
  * \file XXX_XXX_main_commande.cpp
  * \brief code créé pour TER atelier flexible
- * \author Team XXX_XXX (N7 2020-2021)
- * \version 0.1
+ * \author Team XXX_XXX (N7 2026-2027)
+ * \version 1.1
  */
 
 #include "capteurs.h"
@@ -18,6 +18,9 @@
 #include "RobotsInterface.h"
 #include "AigsInterface.h"
 #include <rclcpp/rclcpp.hpp>
+#include <std_msgs/msg/int32.hpp>
+#include <std_msgs/msg/byte.hpp> 
+#include "std_msgs/msg/string.hpp"
 #include <unistd.h>
 
 using namespace std;
