@@ -1,10 +1,12 @@
 
-Nomenclature des noms des fichiers de données : dataP?_Y_Z_nT.proconfig.h
+Nomenclature des noms des fichiers de données : data_P?_E?_Y_Z_rT.proconfig.h
 ----------------------------------------------
 
 Où
 
-? = 34 si les postes 3 et 4 sont utilisés, 1234 si ces quatre postes sont utilisés, etc.
+P? = P34 si les postes 3 et 4 sont utilisés, P1234 si ces quatre postes sont utilisés, etc.
+
+E? = E34 si les postes 3 et 4 sont autorisés pour l'évacuation, P1 si seul ce postes est autorisé pour l'évacuation
 
 Y = nombre de types de produits différents fabriqués (valeur allant de 1 à 6)
 
