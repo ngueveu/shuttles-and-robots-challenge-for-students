@@ -54,7 +54,7 @@ Nous avons plusieurs moyens de lancer la simulation. Cependant, le moyen le plus
    ```
 * Pour compiler les modifications :
   ```bash
-     source script0_Compile.sh Tuto_Basique dataP2_1_1_n0
+     source script0_Compile.sh Tuto_Basique data_P2_E34_1_1_r0
    ```
 * Pour lancer l'exécution de la simulation :
   ```bash
@@ -62,8 +62,8 @@ Nous avons plusieurs moyens de lancer la simulation. Cependant, le moyen le plus
    ```
 * Pour récupérer les logs après la fin de la simulation et valider son bon déroulement
   ```bash
-     ./script2_GetSimuOutput.sh Tuto_Basique dataP2_1_1_n0
-     ./script3_Validation.sh Tuto_Basique dataP2_1_1_n0
+     ./script2_GetSimuOutput.sh Tuto_Basique data_P2_E34_1_1_r0
+     ./script3_Validation.sh Tuto_Basique data_P2_E34_1_1_r0
    ```
 * Pour générer la documentation associée au fichier de commande.
   ```bash
