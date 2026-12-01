@@ -43,12 +43,31 @@ Le schéma suivant permet de repérer les aiguillages, les capteurs, les postes 
 
 
 ### 1.4) Lancement de la simulation
-Nous avons plusieurs moyens de lancer la simulation. Cependant, le moyen le plus simple et celui utilisé par les étudiants consiste à exécuter les lignes suivantes (après avoir ouvert un terminal depuis ce dossier) :
-* Pour aller dans le dossier etu :
+
+Préambule: ouvrir un terminal et se positionner dans le dossier principal (contenant `etu` et `celluleflexible`).
+```bash
+cd shuttles-and-robots-challenge-for-students
+```
+
+Configurer le terminal et (re-)initialiser l'environnement de travail (à refaire si vous fermez le terminal, ou arrêtez la simulation de manière incorrecte) : sourcer ROS 2 ainsi que notre workspace local. Pour ce faire, exécuter les lignes suivantes :
+```bash
+source /opt/ros/jazzy/setup.bash
+```
+```bash
+cd celluleflexible/ros_ws
+source install/setup.bash
+```
+```bash
+cd ../..
+```
+
+Simulations : A présent nous pouvons lancer la simulation. Toutes les manipulations se feront à partir du dossier `etu`. Prenons l'exemple du cas illustratif Tuto_Basique initialement fourni, le moyen le plus simple d'exécuter la simulation correspondante consiste à exécuter les lignes suivantes :
+
+* Pour se positionner dans le dossier `etu`:
   ```bash
      cd etu
    ```
-* Pour récupérer l'exemple Tuto_Basique :
+* Pour récupérer l'exemple Tuto_Basique et le ramener à la racine du dossier etu:
   ```bash
      cp exemple/Tuto_Basique.main_commande.cpp .
    ```
@@ -65,11 +84,10 @@ Nous avons plusieurs moyens de lancer la simulation. Cependant, le moyen le plus
      ./script2_GetSimuOutput.sh Tuto_Basique data_P2_E34_1_1_r0
      ./script3_Validation.sh Tuto_Basique data_P2_E34_1_1_r0
    ```
-* Pour générer la documentation associée au fichier de commande.
+* Pour générer la documentation associée au fichier de commande (doc qui sera générée dans le dossier etu/docfromcpp)
   ```bash
      ./script4_Documentation.sh Tuto_Basique
    ```
-   
    
 ## 2) Partie développement
 
