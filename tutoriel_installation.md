@@ -102,15 +102,18 @@ Enfin, exécutez et attendez la fin de la compilation de l'interface :
 ```bash
 colcon build --packages-select sim_ros2_interface --symlink-install
 ```
+```bash
+cd ../../..
+```
 Vous pouvez alors fermer ce terminal.
 
 # 3) Lancement de la simulation :
-Le dossier est maintenant prêt pour lancer la simulation. On ouvre un nouveau terminal dans le dossier principal (contenant `etu` et `celluleflexible`).
+Le dossier est maintenant prêt pour lancer la simulation. On ouvre un nouveau terminal et on se positionne dans le dossier principal (contenant `etu` et `celluleflexible`).
 ```bash
-cd ../..
+cd shuttles-and-robots-challenge-for-students
 ```
 
-Avant d'exécuter les scripts, il faut impérativement sourcer ROS 2 ainsi que notre workspace local. Exécutez les lignes suivantes :
+Configurer le terminal et (re-)initialiser l'environnement de travail (à refaire si vous fermez le terminal, ou arrêtez la simulation de manière incorrecte) : avant d'exécuter les scripts fournis, il faut impérativement sourcer ROS 2 ainsi que notre workspace local. Pour ce faire, exécuter les lignes suivantes :
 ```bash
 source /opt/ros/jazzy/setup.bash
 ```
@@ -119,13 +122,32 @@ cd celluleflexible/ros_ws
 source install/setup.bash
 ```
 ```bash
-cd ../../etu
-cp exemple/Tuto_Basique.main_commande.cpp .
+cd ../..
 ```
-```bash
-source script0_Compile.sh Tuto_Basique data_P2_E34_1_1_r0
-```
-```bash
-./script1_Run.sh
-```
-Ces lignes configurent votre terminal, compilent l'intégralité des packages, et lancent la simulation en suivant le fichier `Tuto_Basique` et la dataprodconfig `data_P2_E34_1_1_r0`.
+Simulations : A présent nous pouvons lancer différentes simulations. Toutes ces manipulations se font à partir du dossier `etu`. Prenons l'exemple du cas illustratif Tuto_Basique initialement fourni.
+* Pour se positionner dans le dossier `etu`:
+  ```bash
+     cd etu
+   ```
+* Pour récupérer l'exemple Tuto_Basique et le ramener à la racine du dossier etu:
+  ```bash
+     cp exemple/Tuto_Basique.main_commande.cpp .
+   ```
+* Pour compiler les modifications :
+  ```bash
+     source script0_Compile.sh Tuto_Basique data_P2_E34_1_1_r0
+   ```
+* Pour lancer l'exécution de la simulation :
+  ```bash
+     ./script1_Run.sh
+   ```
+* Pour récupérer les logs après la fin de la simulation et valider son bon déroulement
+  ```bash
+     ./script2_GetSimuOutput.sh Tuto_Basique data_P2_E34_1_1_r0
+     ./script3_Validation.sh Tuto_Basique data_P2_E34_1_1_r0
+   ```
+* Pour générer la documentation associée au fichier de commande (doc qui sera générée dans le dossier etu/docfromcpp)
+  ```bash
+     ./script4_Documentation.sh Tuto_Basique
+   ```
+
