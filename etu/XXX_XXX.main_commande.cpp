@@ -40,9 +40,8 @@ int M[PlaceFin+1];
 ///////////  | Exemple configuration produits : début |  //////////
  ******************************************************************* */
 
-// type de produit : séquence de POSTES : durée par poste : nombre de produits
-// 2 : 1 4 : 4 5 : 2
-// 6 : 7 6 5 : 3 6 3 : 1
+// type de produit, nombre de produits par type, séquence de POSTES, 
+// durée par poste, listes des postes d'évacuation autorisés
 
 /*
 const vector<int> Prod_type{    2,
@@ -56,6 +55,8 @@ const vector<vector<int>> Prod_seqdeposte{  { POSTE_1, POSTE_4 },
 
 const vector<vector<int>> Prod_dureeparposte{   { 4, 5 },
                                                 { 3, 6, 3 }};
+
+const vector<int> Postes_evacuation{	2, 5};                                             
 */
 /* ********************************************************
 ///////////  | Exemple configuration produits : fin |  //////////
